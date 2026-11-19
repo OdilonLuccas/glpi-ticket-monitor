@@ -1,0 +1,12 @@
+{
+  "base_url": "https://glpi.sua-organizacao.gov.br",
+  "interval_seconds": 60,
+  "group_name": "Grupo de atendimento Nível 1",
+  "group_id": 0,
+  "current_user_name": "Seu Nome",
+  "current_user_id": 0,
+  "followup_template_name": "INICIAR ATENDIMENTO",
+  "followup_text": "",
+  "profile_dir": "perfil_glpi",
+  "state_file": "estado.json"
+}

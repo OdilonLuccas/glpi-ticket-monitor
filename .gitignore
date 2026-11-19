@@ -1,0 +1,20 @@
+# Configuração local pode conter endereço interno, identificadores pessoais e texto institucional.
+/config.json
+/config.local.json
+
+# Sessão autenticada do navegador e dados de execução.
+/perfil_glpi/
+/estado.json
+/*.log
+
+# Python e ambientes locais.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Artefatos de distribuição.
+/build/
+/dist/
+*.spec
+*.exe
