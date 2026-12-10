@@ -133,7 +133,9 @@ Este repositório ainda não contém uma licença de código. Escolha e inclua u
 
 ### 🔗 Faz parte do meu portfólio
 Trilha **Suporte e infraestrutura** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-glpi), onde mostro como meus projetos se conectam.
+
 **Projetos relacionados:** [Caderno de Linux](https://github.com/OdilonLuccas/dio-linux-notebooklm) · [Claude no Firefox](https://github.com/OdilonLuccas/claude-firefox)
+
 **Em desenvolvimento (privado):** Sistema de chamados sem login · Home lab (TCC)
 
 [Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
